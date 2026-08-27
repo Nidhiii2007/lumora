@@ -55,12 +55,7 @@ function Navbar() {
             How it works
           </button>
 
-          <button
-            onClick={() => goTo("/#features")}
-            className="text-sm font-medium text-[#292524] transition-colors hover:text-[#D96C4F]"
-          >
-            Features
-          </button>
+          
 
         </div>
 
@@ -150,12 +145,7 @@ function Navbar() {
               How it works
             </button>
 
-            <button
-              onClick={() => goTo("/#features")}
-              className="text-left font-medium text-[#292524]"
-            >
-              Features
-            </button>
+            
 
             <button
               onClick={() => goTo("/discover")}
